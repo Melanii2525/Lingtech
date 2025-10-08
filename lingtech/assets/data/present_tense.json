@@ -1,0 +1,47 @@
+{
+    "present_tense": [
+      {
+        "subject": "I",
+        "verb": "eat",
+        "example": "I eat breakfast every morning.",
+        "translation": "Saya makan sarapan setiap pagi."
+      },
+      {
+        "subject": "You",
+        "verb": "play",
+        "example": "You play football on Sundays.",
+        "translation": "Kamu bermain sepak bola setiap hari Minggu."
+      },
+      {
+        "subject": "He",
+        "verb": "reads",
+        "example": "He reads a book every night.",
+        "translation": "Dia (laki-laki) membaca buku setiap malam."
+      },
+      {
+        "subject": "She",
+        "verb": "writes",
+        "example": "She writes a letter to her friend.",
+        "translation": "Dia (perempuan) menulis surat untuk temannya."
+      },
+      {
+        "subject": "It",
+        "verb": "barks",
+        "example": "It barks loudly at night.",
+        "translation": "Itu menggonggong dengan keras di malam hari."
+      },
+      {
+        "subject": "We",
+        "verb": "study",
+        "example": "We study English every day.",
+        "translation": "Kami belajar bahasa Inggris setiap hari."
+      },
+      {
+        "subject": "They",
+        "verb": "watch",
+        "example": "They watch TV in the evening.",
+        "translation": "Mereka menonton TV di malam hari."
+      }
+    ]
+  }
+  

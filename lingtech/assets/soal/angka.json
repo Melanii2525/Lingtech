@@ -1,0 +1,102 @@
+[
+    {
+        "soal": "Berapa bahasa Inggris dari angka 'dua belas'?",
+        "pilihan": ["Twelve", "Twenty", "Ten", "Eleven"],
+        "jawaban": "Twelve"
+      },
+      {
+        "soal": "Apa arti 'seventy' dalam bahasa Indonesia?",
+        "pilihan": ["Tujuh belas", "Tujuh puluh", "Tiga puluh tujuh", "Tujuh"],
+        "jawaban": "Tujuh puluh"
+      },
+      {
+        "soal": "Apa bahasa Inggris dari angka 'seratus'?",
+        "pilihan": ["A thousand", "One hundred", "Ten", "A million"],
+        "jawaban": "One hundred"
+      },
+      {
+        "soal": "Angka berapa yang disebut 'nineteen' dalam bahasa Indonesia?",
+        "pilihan": ["Sembilan belas", "Sembilan puluh", "Enam belas", "Delapan belas"],
+        "jawaban": "Sembilan belas"
+      },
+      {
+        "soal": "Apa bahasa Inggris dari 'empat puluh lima'?",
+        "pilihan": ["Four five", "Forty five", "Fourteen five", "Fifty four"],
+        "jawaban": "Forty five"
+      },
+      {
+        "soal": "Apa arti dari 'eighty-one'?",
+        "pilihan": ["Delapan puluh", "Delapan belas", "Delapan puluh satu", "Delapan satu"],
+        "jawaban": "Delapan puluh satu"
+      },
+      {
+        "soal": "Bagaimana menulis '55' dalam bahasa Inggris?",
+        "pilihan": ["Fifty five", "Five fifteen", "Fifteen five", "Five five"],
+        "jawaban": "Fifty five"
+      },
+      {
+        "soal": "Berapa angka dari kata 'sixty'?",
+        "pilihan": ["60", "16", "6", "600"],
+        "jawaban": "60"
+      },
+      {
+        "soal": "Manakah yang berarti 'seratus dua puluh' dalam bahasa Inggris?",
+        "pilihan": ["Two hundred twenty", "One twenty", "One hundred twenty", "Twenty hundred"],
+        "jawaban": "One hundred twenty"
+      },
+      {
+        "soal": "Apa bahasa Inggris dari angka 'sembilan puluh sembilan'?",
+        "pilihan": ["Ninety nine", "Nineteen nine", "Nine ninety", "Ninety ten"],
+        "jawaban": "Ninety nine"
+      },
+      {
+        "soal": "Apa arti dari kata 'thirty'?",
+        "pilihan": ["Tiga puluh", "Tiga belas", "Tiga ratus", "Tiga"],
+        "jawaban": "Tiga puluh"
+      },
+      {
+        "soal": "Angka 'seventeen' dalam bahasa Indonesia adalah?",
+        "pilihan": ["Tujuh", "Tujuh belas", "Tujuh puluh", "Enam belas"],
+        "jawaban": "Tujuh belas"
+      },
+      {
+        "soal": "Berapa angka dari 'one thousand'?",
+        "pilihan": ["1000", "100", "10", "10000"],
+        "jawaban": "1000"
+      },
+      {
+        "soal": "Apa bahasa Inggris dari 'dua puluh satu'?",
+        "pilihan": ["Two one", "Twenty one", "Twenty eleven", "Twenty two"],
+        "jawaban": "Twenty one"
+      },
+      {
+        "soal": "Apa arti dari 'eleven'?",
+        "pilihan": ["Delapan", "Dua belas", "Sebelas", "Sepuluh"],
+        "jawaban": "Sebelas"
+      },
+      {
+        "soal": "Apa bahasa Inggris dari 'tiga belas'?",
+        "pilihan": ["Thirty", "Thirteen", "Three ten", "Thirty three"],
+        "jawaban": "Thirteen"
+      },
+      {
+        "soal": "Berapa angka dari 'forty-seven'?",
+        "pilihan": ["74", "47", "57", "27"],
+        "jawaban": "47"
+      },
+      {
+        "soal": "Manakah yang benar untuk 'enam puluh delapan' dalam bahasa Inggris?",
+        "pilihan": ["Sixty eight", "Six eight", "Sixty eighteen", "Eighty six"],
+        "jawaban": "Sixty eight"
+      },
+      {
+        "soal": "Apa arti dari 'twenty-five'?",
+        "pilihan": ["Dua puluh lima", "Lima puluh dua", "Dua belas lima", "Dua lima"],
+        "jawaban": "Dua puluh lima"
+      },
+      {
+        "soal": "Apa bahasa Inggris dari 'tujuh puluh tujuh'?",
+        "pilihan": ["Seventy seven", "Seven seven", "Seventeen seven", "Seven seventy"],
+        "jawaban": "Seventy seven"
+      }
+]

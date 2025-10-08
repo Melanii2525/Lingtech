@@ -1,0 +1,162 @@
+[
+    {
+      "soal": "Apa arti dari ungkapan \"How are you?\"?",
+      "pilihan": [
+        "Menanyakan waktu.",
+        "Menanyakan nama.",
+        "Menanyakan keadaan seseorang.",
+        "Menanyakan asal seseorang."
+      ],
+      "jawaban": "Menanyakan keadaan seseorang."
+    },
+    {
+      "soal": "Jika seseorang menjawab 'How are you?' dengan 'I'm fine, thank you.', apa artinya?",
+      "pilihan": [
+        "Saya baik-baik saja, terima kasih.",
+        "Saya sedang menonton film.",
+        "Saya dari New York.",
+        "Saya tidak mengerti."
+      ],
+      "jawaban": "Saya baik-baik saja, terima kasih."
+    },
+    {
+      "soal": "Apa arti dari 'What's your name?'?",
+      "pilihan": [
+        "Dari mana asalmu?",
+        "Siapa nama kamu?",
+        "Apa yang kamu lakukan?",
+        "Jam berapa sekarang?"
+      ],
+      "jawaban": "Siapa nama kamu?"
+    },
+    {
+      "soal": "Jika seseorang berkata 'My name is Alex.', apa artinya?",
+      "pilihan": [
+        "Saya dari New York.",
+        "Nama saya Alex.",
+        "Saya baik-baik saja.",
+        "Bisakah kamu membantu saya?"
+      ],
+      "jawaban": "Nama saya Alex."
+    },
+    {
+      "soal": "Apa arti dari 'Where are you from?'?",
+      "pilihan": [
+        "Siapa nama kamu?",
+        "Dari mana asalmu?",
+        "Apa yang kamu lakukan?",
+        "Apa kabar?"
+      ],
+      "jawaban": "Dari mana asalmu?"
+    },
+    {
+      "soal": "Jika seseorang berkata 'I'm from New York.', artinya adalah...",
+      "pilihan": [
+        "Saya dari New York.",
+        "Saya sedang menonton film.",
+        "Nama saya Alex.",
+        "Jam berapa sekarang?"
+      ],
+      "jawaban": "Saya dari New York."
+    },
+    {
+      "soal": "Apa arti dari 'What time is it?'?",
+      "pilihan": [
+        "Apa yang kamu lakukan?",
+        "Bisakah kamu membantu saya?",
+        "Jam berapa sekarang?",
+        "Apa kabar?"
+      ],
+      "jawaban": "Jam berapa sekarang?"
+    },
+    {
+      "soal": "Jika seseorang menjawab 'It's 3:30 PM.', artinya adalah...",
+      "pilihan": [
+        "Jam 3:30 sore.",
+        "Saya dari New York.",
+        "Saya tidak mengerti.",
+        "Tentu, bagaimana saya bisa membantu?"
+      ],
+      "jawaban": "Jam 3:30 sore."
+    },
+    {
+      "soal": "Apa arti dari 'Can you help me?'?",
+      "pilihan": [
+        "Bisakah kamu membantu saya?",
+        "Apa yang kamu lakukan?",
+        "Saya tidak mengerti.",
+        "Tentu, bagaimana saya bisa membantu?"
+      ],
+      "jawaban": "Bisakah kamu membantu saya?"
+    },
+    {
+      "soal": "Jika seseorang menjawab 'Sure, how can I help?', apa artinya?",
+      "pilihan": [
+        "Tentu, bagaimana saya bisa membantu?",
+        "Saya tidak mengerti.",
+        "Saya sedang menonton film.",
+        "Saya dari New York."
+      ],
+      "jawaban": "Tentu, bagaimana saya bisa membantu?"
+    },
+    {
+      "soal": "Apa arti dari 'I don't understand.'?",
+      "pilihan": [
+        "Saya tidak mengerti.",
+        "Bisakah kamu mengulangnya, tolong?",
+        "Jam berapa sekarang?",
+        "Tentu, bagaimana saya bisa membantu?"
+      ],
+      "jawaban": "Saya tidak mengerti."
+    },
+    {
+      "soal": "Apa arti dari 'Could you repeat that, please?'?",
+      "pilihan": [
+        "Bisakah kamu mengulangnya, tolong?",
+        "Apa yang kamu lakukan?",
+        "Apa kabar?",
+        "Saya baik-baik saja."
+      ],
+      "jawaban": "Bisakah kamu mengulangnya, tolong?"
+    },
+    {
+      "soal": "Apa arti dari 'What are you doing?'?",
+      "pilihan": [
+        "Siapa nama kamu?",
+        "Apa yang kamu lakukan?",
+        "Dari mana asalmu?",
+        "Jam berapa sekarang?"
+      ],
+      "jawaban": "Apa yang kamu lakukan?"
+    },
+    {
+      "soal": "Jika seseorang menjawab 'I'm just watching a movie.', artinya adalah...",
+      "pilihan": [
+        "Saya sedang menonton film.",
+        "Saya tidak mengerti.",
+        "Saya dari New York.",
+        "Jam berapa sekarang?"
+      ],
+      "jawaban": "Saya sedang menonton film."
+    },
+    {
+      "soal": "Apa arti dari 'See you later!'?",
+      "pilihan": [
+        "Sampai jumpa nanti!",
+        "Senang bertemu denganmu.",
+        "Selamat malam.",
+        "Apa kabar?"
+      ],
+      "jawaban": "Sampai jumpa nanti!"
+    },
+    {
+      "soal": "Apa arti dari 'Good night!'?",
+      "pilihan": [
+        "Selamat pagi!",
+        "Selamat malam!",
+        "Sampai jumpa nanti!",
+        "Apa kabar?"
+      ],
+      "jawaban": "Selamat malam!"
+    }
+]  

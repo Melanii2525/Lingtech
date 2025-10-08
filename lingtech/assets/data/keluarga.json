@@ -1,0 +1,77 @@
+[
+  {
+    "indonesia": "Ayah",
+    "english": "Father",
+    "image": "assets/ayah.png"
+  },
+  {
+    "indonesia": "Ibu",
+    "english": "Mother",
+    "image": "assets/ibu.png"
+  },
+  {
+    "indonesia": "Anak Laki-laki",
+    "english": "Son",
+    "image": "assets/anakcwo.png"
+  },
+  {
+    "indonesia": "Anak Perempuan",
+    "english": "Daughter",
+    "image": "assets/anakcwe.png"
+  },
+  {
+    "indonesia": "Kakek",
+    "english": "Grandfather",
+    "image": "assets/kakek.png"
+  },
+  {
+    "indonesia": "Nenek",
+    "english": "Grandmother",
+    "image": "assets/nenek.png"
+  },
+  {
+    "indonesia": "Paman",
+    "english": "Uncle",
+    "image": "assets/paman.png"
+  },
+  {
+    "indonesia": "Bibi",
+    "english": "Aunt",
+    "image": "assets/bibi.png"
+  },
+  {
+    "indonesia": "Kakak Laki-laki",
+    "english": "Older Brother",
+    "image": "assets/kakacwo.png"
+  },
+  {
+    "indonesia": "Kakak Perempuan",
+    "english": "Older Sister",
+    "image": "assets/kakacwe.png"
+  },
+  {
+    "indonesia": "Adik Laki-laki",
+    "english": "Younger Brother",
+    "image": "assets/adikcwo.png"
+  },
+  {
+    "indonesia": "Adik Perempuan",
+    "english": "Younger Sister",
+    "image": "assets/adikcwe.png"
+  },
+  {
+    "indonesia": "Sepupu Laki-laki",
+    "english": "Male Cousin",
+    "image": "assets/sepupucwo.png"
+  },
+  {
+    "indonesia": "Sepupu Perempuan",
+    "english": "Female Cousin",
+    "image": "assets/sepupucwe.png"
+  },
+  {
+    "indonesia": "Keluarga",
+    "english": "Family",
+    "image": "assets/keluarga.png"
+  }
+]

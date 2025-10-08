@@ -1,0 +1,70 @@
+{
+    "expressions": [
+      {
+        "expression": "How are you?",
+        "translation": "Apa kabar?",
+        "meaning": "Sapaan untuk menanyakan kabar"
+      },
+      {
+        "expression": "I'm fine, thank you.",
+        "translation": "Saya baik-baik saja, terima kasih.",
+        "meaning": "Jawaban ketika ditanya kabar"
+      },
+      {
+        "expression": "Nice to meet you.",
+        "translation": "Senang bertemu denganmu.",
+        "meaning": "Ungkapan pertemuan pertama"
+      },
+      {
+        "expression": "See you later.",
+        "translation": "Sampai jumpa!",
+        "meaning": "Ungkapan perpisahan informal"
+      },
+      {
+        "expression": "Thank you very much.",
+        "translation": "Terima kasih banyak.",
+        "meaning": "Ungkapan terima kasih"
+      },
+      {
+        "expression": "You're welcome.",
+        "translation": "Sama-sama.",
+        "meaning": "Balasan setelah seseorang mengucapkan terima kasih"
+      },
+      {
+        "expression": "Excuse me.",
+        "translation": "Permisi.",
+        "meaning": "Ungkapan meminta izin atau perhatian"
+      },
+      {
+        "expression": "I'm sorry.",
+        "translation": "Maaf.",
+        "meaning": "Ungkapan permintaan maaf"
+      },
+      {
+        "expression": "That's great!",
+        "translation": "Itu luar biasa!",
+        "meaning": "Ungkapan kegembiraan atau kekaguman"
+      },
+      {
+        "expression": "I don't understand.",
+        "translation": "Saya tidak mengerti.",
+        "meaning": "Ungkapan ketika tidak mengerti"
+      },
+      {
+        "expression": "Good morning!",
+        "translation": "Selamat pagi!",
+        "meaning": "Sapaan di pagi hari"
+      },
+      {
+        "expression": "What time is it?",
+        "translation": "Jam berapa?",
+        "meaning": "Pertanyaan untuk menanyakan waktu"
+      },
+      {
+        "expression": "I need help.",
+        "translation": "Saya butuh bantuan.",
+        "meaning": "Ungkapan meminta bantuan"
+      }
+    ]
+  }
+  

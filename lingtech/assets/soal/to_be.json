@@ -1,0 +1,52 @@
+[
+      {
+        "soal": "I ___ happy.",
+        "pilihan": ["is", "are", "am"],
+        "jawaban": "am"
+      },
+      {
+        "soal": "You ___ a student.",
+        "pilihan": ["am", "is", "are"],
+        "jawaban": "are"
+      },
+      {
+        "soal": "He ___ tall.",
+        "pilihan": ["are", "is", "am"],
+        "jawaban": "is"
+      },
+      {
+        "soal": "She ___ kind.",
+        "pilihan": ["is", "am", "are"],
+        "jawaban": "is"
+      },
+      {
+        "soal": "It ___ a cat.",
+        "pilihan": ["are", "am", "is"],
+        "jawaban": "is"
+      },
+      {
+        "soal": "We ___ friends.",
+        "pilihan": ["am", "is", "are"],
+        "jawaban": "are"
+      },
+      {
+        "soal": "They ___ here.",
+        "pilihan": ["is", "are", "am"],
+        "jawaban": "are"
+      },
+      {
+        "soal": "He ___ a doctor.",
+        "pilihan": ["am", "is", "are"],
+        "jawaban": "is"
+      },
+      {
+        "soal": "You ___ my teacher.",
+        "pilihan": ["is", "are", "am"],
+        "jawaban": "are"
+      },
+      {
+        "soal": "We ___ at school.",
+        "pilihan": ["is", "am", "are"],
+        "jawaban": "are"
+      }
+]

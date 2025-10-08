@@ -1,0 +1,77 @@
+[
+    {
+      "indonesia": "Bangun tidur",
+      "english": "Wake up",
+      "image": "assets/bangun.png"
+    },
+    {
+      "indonesia": "Menyikat gigi",
+      "english": "Brush teeth",
+      "image": "assets/sikatgigi.png"
+    },
+    {
+      "indonesia": "Mandi",
+      "english": "Take a shower",
+      "image": "assets/mandi.png"
+    },
+    {
+      "indonesia": "Sarapan",
+      "english": "Eat breakfast",
+      "image": "assets/sarapan.png"
+    },
+    {
+      "indonesia": "Pergi ke sekolah",
+      "english": "Go to school",
+      "image": "assets/berangkat.png"
+    },
+    {
+      "indonesia": "Belajar",
+      "english": "Study",
+      "image": "assets/belajar.png"
+    },
+    {
+      "indonesia": "Istirahat",
+      "english": "Take a break",
+      "image": "assets/istirahat.png"
+    },
+    {
+      "indonesia": "Makan siang",
+      "english": "Eat lunch",
+      "image": "assets/makansiang.png"
+    },
+    {
+      "indonesia": "Pulang ke rumah",
+      "english": "Go home",
+      "image": "assets/pulang.png"
+    },
+    {
+      "indonesia": "Tidur siang",
+      "english": "Take a nap",
+      "image": "assets/tidursiang.png"
+    },
+    {
+      "indonesia": "Mengerjakan PR",
+      "english": "Do homework",
+      "image": "assets/nugas.png"
+    },
+    {
+      "indonesia": "Bermain",
+      "english": "Play",
+      "image": "assets/main.png"
+    },
+    {
+      "indonesia": "Makan malam",
+      "english": "Eat dinner",
+      "image": "assets/makanmalam.png"
+    },
+    {
+      "indonesia": "Menonton TV",
+      "english": "Watch TV",
+      "image": "assets/nonton.png"
+    },
+    {
+      "indonesia": "Tidur malam",
+      "english": "Go to sleep",
+      "image": "assets/tidurmalam.png"
+    }
+]

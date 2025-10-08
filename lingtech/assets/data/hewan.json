@@ -1,0 +1,132 @@
+[
+    {
+      "indonesia": "Kucing",
+      "english": "Cat",
+      "image": "assets/kucing.png"
+    },
+    {
+      "indonesia": "Anjing",
+      "english": "Dog",
+      "image": "assets/anjing.png"
+    },
+    {
+      "indonesia": "Gajah",
+      "english": "Elephant",
+      "image": "assets/gajah.png"
+    },
+    {
+      "indonesia": "Harimau",
+      "english": "Tiger",
+      "image": "assets/harimau.png"
+    },
+    {
+      "indonesia": "Singa",
+      "english": "Lion",
+      "image": "assets/singa.png"
+    },
+    {
+      "indonesia": "Kelinci",
+      "english": "Rabbit",
+      "image": "assets/kelinci.png"
+    },
+    {
+      "indonesia": "Monyet",
+      "english": "Monkey",
+      "image": "assets/monyet.png"
+    },
+    {
+      "indonesia": "Beruang",
+      "english": "Bear",
+      "image": "assets/beruang.png"
+    },
+    {
+      "indonesia": "Zebra",
+      "english": "Zebra",
+      "image": "assets/zebra.png"
+    },
+    {
+      "indonesia": "Jerapah",
+      "english": "Giraffe",
+      "image": "assets/jerapah.png"
+    },
+    {
+      "indonesia": "Kuda",
+      "english": "Horse",
+      "image": "assets/kuda.png"
+    },
+    {
+      "indonesia": "Sapi",
+      "english": "Cow",
+      "image": "assets/sapi.png"
+    },
+    {
+      "indonesia": "Kambing",
+      "english": "Goat",
+      "image": "assets/kambing.png"
+    },
+    {
+      "indonesia": "Domba",
+      "english": "Sheep",
+      "image": "assets/domba.png"
+    },
+    {
+      "indonesia": "Bebek",
+      "english": "Duck",
+      "image": "assets/bebek.png"
+    },
+    {
+      "indonesia": "Ayam",
+      "english": "Chicken",
+      "image": "assets/ayam.png"
+    },
+    {
+      "indonesia": "Katak",
+      "english": "Frog",
+      "image": "assets/katak.png"
+    },
+    {
+      "indonesia": "Ular",
+      "english": "Snake",
+      "image": "assets/ular.png"
+    },
+    {
+      "indonesia": "Buaya",
+      "english": "Crocodile",
+      "image": "assets/buaya.png"
+    },
+    {
+      "indonesia": "Kura-kura",
+      "english": "Turtle",
+      "image": "assets/kura.png"
+    },
+    {
+      "indonesia": "Ikan",
+      "english": "Fish",
+      "image": "assets/ikan.png"
+    },
+    {
+      "indonesia": "Hiu",
+      "english": "Shark",
+      "image": "assets/hiu.png"
+    },
+    {
+      "indonesia": "Paus",
+      "english": "Whale",
+      "image": "assets/paus.png"
+    },
+    {
+      "indonesia": "Pinguin",
+      "english": "Penguin",
+      "image": "assets/pinguin.png"
+    },
+    {
+      "indonesia": "Burung hantu",
+      "english": "Owl",
+      "image": "assets/hantu.png"
+    },
+    {
+      "indonesia": "Elang",
+      "english": "Eagle",
+      "image": "assets/elang.png"
+    }
+]  

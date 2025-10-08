@@ -1,0 +1,85 @@
+{
+    "daily_conversations": [
+      {
+        "expression": "How are you?",
+        "translation": "Apa kabar?",
+        "meaning": "Menanyakan keadaan seseorang."
+      },
+      {
+        "expression": "I'm fine, thank you.",
+        "translation": "Saya baik-baik saja, terima kasih.",
+        "meaning": "Menanggapi pertanyaan 'How are you?'."
+      },
+      {
+        "expression": "What's your name?",
+        "translation": "Siapa nama kamu?",
+        "meaning": "Menanyakan nama seseorang."
+      },
+      {
+        "expression": "My name is Alex.",
+        "translation": "Nama saya Alex.",
+        "meaning": "Memberikan informasi tentang nama."
+      },
+      {
+        "expression": "Where are you from?",
+        "translation": "Dari mana asalmu?",
+        "meaning": "Menanyakan asal seseorang."
+      },
+      {
+        "expression": "I'm from New York.",
+        "translation": "Saya dari New York.",
+        "meaning": "Memberikan informasi tentang asal."
+      },
+      {
+        "expression": "What time is it?",
+        "translation": "Jam berapa sekarang?",
+        "meaning": "Menanyakan waktu."
+      },
+      {
+        "expression": "It's 3:30 PM.",
+        "translation": "Jam 3:30 sore.",
+        "meaning": "Memberikan informasi waktu."
+      },
+      {
+        "expression": "Can you help me?",
+        "translation": "Bisakah kamu membantu saya?",
+        "meaning": "Meminta bantuan."
+      },
+      {
+        "expression": "Sure, how can I help?",
+        "translation": "Tentu, bagaimana saya bisa membantu?",
+        "meaning": "Menanggapi permintaan bantuan."
+      },
+      {
+        "expression": "I don't understand.",
+        "translation": "Saya tidak mengerti.",
+        "meaning": "Mengungkapkan kebingungannya."
+      },
+      {
+        "expression": "Could you repeat that, please?",
+        "translation": "Bisakah kamu mengulangnya, tolong?",
+        "meaning": "Meminta untuk mengulang sesuatu."
+      },
+      {
+        "expression": "What are you doing?",
+        "translation": "Apa yang kamu lakukan?",
+        "meaning": "Menanyakan aktivitas seseorang."
+      },
+      {
+        "expression": "I'm just watching a movie.",
+        "translation": "Saya sedang menonton film.",
+        "meaning": "Menanggapi pertanyaan tentang aktivitas."
+      },
+      {
+        "expression": "See you later!",
+        "translation": "Sampai jumpa nanti!",
+        "meaning": "Ucapan perpisahan."
+      },
+      {
+        "expression": "Good night!",
+        "translation": "Selamat malam!",
+        "meaning": "Ucapan selamat tidur."
+      }
+    ]
+  }
+  

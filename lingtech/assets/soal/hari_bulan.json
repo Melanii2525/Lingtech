@@ -1,0 +1,77 @@
+[
+    {
+        "soal": "Apa kata dalam Bahasa Inggris untuk 'Minggu'?",
+        "pilihan": ["Sunday", "Monday", "Tuesday", "Wednesday"],
+        "jawaban": "Sunday"
+      },
+      {
+        "soal": "Apa kata dalam Bahasa Inggris untuk 'Senin'?",
+        "pilihan": ["Monday", "Friday", "Saturday", "Thursday"],
+        "jawaban": "Monday"
+      },
+      {
+        "soal": "Apa kata dalam Bahasa Inggris untuk 'Selasa'?",
+        "pilihan": ["Tuesday", "Wednesday", "Thursday", "Sunday"],
+        "jawaban": "Tuesday"
+      },
+      {
+        "soal": "Apa kata dalam Bahasa Inggris untuk 'Rabu'?",
+        "pilihan": ["Wednesday", "Thursday", "Tuesday", "Friday"],
+        "jawaban": "Wednesday"
+      },
+      {
+        "soal": "Apa kata dalam Bahasa Inggris untuk 'Kamis'?",
+        "pilihan": ["Thursday", "Monday", "Saturday", "Friday"],
+        "jawaban": "Thursday"
+      },
+      {
+        "soal": "Apa kata dalam Bahasa Inggris untuk 'Jumat'?",
+        "pilihan": ["Friday", "Saturday", "Sunday", "Monday"],
+        "jawaban": "Friday"
+      },
+      {
+        "soal": "Apa kata dalam Bahasa Inggris untuk 'Sabtu'?",
+        "pilihan": ["Saturday", "Sunday", "Thursday", "Tuesday"],
+        "jawaban": "Saturday"
+      },
+      {
+        "soal": "Apa kata dalam Bahasa Inggris untuk 'Januari'?",
+        "pilihan": ["January", "February", "March", "April"],
+        "jawaban": "January"
+      },
+      {
+        "soal": "Apa kata dalam Bahasa Inggris untuk 'Februari'?",
+        "pilihan": ["February", "January", "March", "May"],
+        "jawaban": "February"
+      },
+      {
+        "soal": "Apa kata dalam Bahasa Inggris untuk 'Maret'?",
+        "pilihan": ["March", "April", "May", "June"],
+        "jawaban": "March"
+      },
+      {
+        "soal": "Apa kata dalam Bahasa Inggris untuk 'April'?",
+        "pilihan": ["April", "March", "June", "July"],
+        "jawaban": "April"
+      },
+      {
+        "soal": "Apa kata dalam Bahasa Inggris untuk 'Mei'?",
+        "pilihan": ["May", "June", "July", "August"],
+        "jawaban": "May"
+      },
+      {
+        "soal": "Apa kata dalam Bahasa Inggris untuk 'Juni'?",
+        "pilihan": ["June", "May", "July", "August"],
+        "jawaban": "June"
+      },
+      {
+        "soal": "Apa kata dalam Bahasa Inggris untuk 'Juli'?",
+        "pilihan": ["July", "August", "June", "September"],
+        "jawaban": "July"
+      },
+      {
+        "soal": "Apa kata dalam Bahasa Inggris untuk 'Agustus'?",
+        "pilihan": ["August", "July", "September", "October"],
+        "jawaban": "August"
+      }
+]

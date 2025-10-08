@@ -1,0 +1,102 @@
+[
+    {
+        "soal": "Apa huruf pertama dalam alfabet bahasa Inggris?",
+        "pilihan": ["A", "B", "C", "Z"],
+        "jawaban": "A"
+      },
+      {
+        "soal": "Apa huruf terakhir dalam alfabet bahasa Inggris?",
+        "pilihan": ["Y", "Z", "X", "W"],
+        "jawaban": "Z"
+      },
+      {
+        "soal": "Huruf apa yang datang setelah 'C'?",
+        "pilihan": ["D", "B", "E", "F"],
+        "jawaban": "D"
+      },
+      {
+        "soal": "Huruf apa yang datang sebelum 'M'?",
+        "pilihan": ["L", "K", "N", "O"],
+        "jawaban": "L"
+      },
+      {
+        "soal": "Apa huruf kelima dalam alfabet bahasa Inggris?",
+        "pilihan": ["E", "D", "F", "G"],
+        "jawaban": "E"
+      },
+      {
+        "soal": "Manakah dari huruf berikut yang merupakan huruf vokal?",
+        "pilihan": ["A", "B", "C", "D"],
+        "jawaban": "A"
+      },
+      {
+        "soal": "Apa huruf ketiga dalam alfabet bahasa Inggris?",
+        "pilihan": ["A", "B", "C", "D"],
+        "jawaban": "C"
+      },
+      {
+        "soal": "Apa huruf sebelum 'B'?",
+        "pilihan": ["A", "C", "D", "Z"],
+        "jawaban": "A"
+      },
+      {
+        "soal": "Huruf apa yang datang setelah 'H'?",
+        "pilihan": ["I", "J", "G", "F"],
+        "jawaban": "I"
+      },
+      {
+        "soal": "Manakah dari huruf berikut ini yang termasuk huruf konsonan?",
+        "pilihan": ["B", "A", "E", "O"],
+        "jawaban": "B"
+      },
+      {
+        "soal": "Huruf apa yang terletak di antara 'J' dan 'L'?",
+        "pilihan": ["K", "I", "M", "H"],
+        "jawaban": "K"
+      },
+      {
+        "soal": "Huruf ke-10 dalam alfabet bahasa Inggris adalah?",
+        "pilihan": ["I", "J", "K", "L"],
+        "jawaban": "J"
+      },
+      {
+        "soal": "Apa huruf setelah 'R'?",
+        "pilihan": ["S", "Q", "T", "U"],
+        "jawaban": "S"
+      },
+      {
+        "soal": "Apa huruf sebelum 'Y'?",
+        "pilihan": ["W", "X", "Z", "V"],
+        "jawaban": "X"
+      },
+      {
+        "soal": "Huruf apa yang berada di urutan ke-15?",
+        "pilihan": ["O", "P", "Q", "R"],
+        "jawaban": "O"
+      },
+      {
+        "soal": "Huruf setelah 'E' adalah?",
+        "pilihan": ["D", "F", "G", "H"],
+        "jawaban": "F"
+      },
+      {
+        "soal": "Huruf sebelum 'G' adalah?",
+        "pilihan": ["F", "E", "H", "I"],
+        "jawaban": "F"
+      },
+      {
+        "soal": "Huruf apa yang berada di antara 'T' dan 'V'?",
+        "pilihan": ["U", "W", "S", "X"],
+        "jawaban": "U"
+      },
+      {
+        "soal": "Apa huruf ke-20 dalam alfabet bahasa Inggris?",
+        "pilihan": ["T", "S", "U", "V"],
+        "jawaban": "T"
+      },
+      {
+        "soal": "Huruf apa yang datang setelah 'N'?",
+        "pilihan": ["M", "O", "P", "Q"],
+        "jawaban": "O"
+      }
+]

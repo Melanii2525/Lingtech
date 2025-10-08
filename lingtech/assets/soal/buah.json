@@ -1,0 +1,102 @@
+[
+    {
+        "soal": "Apa Bahasa Inggris dari 'manggis'?",
+        "pilihan": ["Mangosteen", "Rambutan", "Durian", "Guava"],
+        "jawaban": "Mangosteen"
+      },
+      {
+        "soal": "Apa Bahasa Inggris dari 'salak'?",
+        "pilihan": ["Salak", "Snake fruit", "Lychee", "Sapodilla"],
+        "jawaban": "Salak"
+      },
+      {
+        "soal": "Apa Bahasa Inggris dari 'belimbing'?",
+        "pilihan": ["Star fruit", "Kiwi", "Fig", "Papaya"],
+        "jawaban": "Star fruit"
+      },
+      {
+        "soal": "Apa Bahasa Inggris dari 'jeruk'?",
+        "pilihan": ["Orange", "Lemon", "Pineapple", "Lime"],
+        "jawaban": "Orange"
+      },
+      {
+        "soal": "Apa Bahasa Inggris dari 'naga'?",
+        "pilihan": ["Dragon fruit", "Fig", "Pomegranate", "Passion fruit"],
+        "jawaban": "Dragon fruit"
+      },
+      {
+        "soal": "Apa Bahasa Inggris dari 'markisa'?",
+        "pilihan": ["Passion fruit", "Papaya", "Coconut", "Lychee"],
+        "jawaban": "Passion fruit"
+      },
+      {
+        "soal": "Apa Bahasa Inggris dari 'jambu air'?",
+        "pilihan": ["Water apple", "Guava", "Mangosteen", "Soursop"],
+        "jawaban": "Water apple"
+      },
+      {
+        "soal": "Apa Bahasa Inggris dari 'semangka'?",
+        "pilihan": ["Watermelon", "Melon", "Coconut", "Strawberry"],
+        "jawaban": "Watermelon"
+      },
+      {
+        "soal": "Apa Bahasa Inggris dari 'sirsak'?",
+        "pilihan": ["Soursop", "Star fruit", "Papaya", "Durian"],
+        "jawaban": "Soursop"
+      },
+      {
+        "soal": "Apa Bahasa Inggris dari 'apel'?",
+        "pilihan": ["Apple", "Avocado", "Pear", "Melon"],
+        "jawaban": "Apple"
+      },
+      {
+        "soal": "Apa Bahasa Inggris dari 'durian'?",
+        "pilihan": ["Durian", "Soursop", "Salak", "Langsat"],
+        "jawaban": "Durian"
+      },
+      {
+        "soal": "Apa Bahasa Inggris dari 'leci'?",
+        "pilihan": ["Lychee", "Rambutan", "Mangosteen", "Grape"],
+        "jawaban": "Lychee"
+      },
+      {
+        "soal": "Apa Bahasa Inggris dari 'tin'?",
+        "pilihan": ["Fig", "Date", "Plum", "Passion fruit"],
+        "jawaban": "Fig"
+      },
+      {
+        "soal": "Apa Bahasa Inggris dari 'anggur'?",
+        "pilihan": ["Grape", "Cherry", "Pomegranate", "Blueberry"],
+        "jawaban": "Grape"
+      },
+      {
+        "soal": "Apa Bahasa Inggris dari 'alpukat'?",
+        "pilihan": ["Avocado", "Apple", "Papaya", "Melon"],
+        "jawaban": "Avocado"
+      },
+      {
+        "soal": "Apa Bahasa Inggris dari 'jambu'?",
+        "pilihan": ["Guava", "Water apple", "Pear", "Soursop"],
+        "jawaban": "Guava"
+      },
+      {
+        "soal": "Apa Bahasa Inggris dari 'stroberry'?",
+        "pilihan": ["Strawberry", "Cherry", "Watermelon", "Grape"],
+        "jawaban": "Strawberry"
+      },
+      {
+        "soal": "Apa Bahasa Inggris dari 'duku'?",
+        "pilihan": ["Duku", "Langsat", "Mangosteen", "Guava"],
+        "jawaban": "Duku"
+      },
+      {
+        "soal": "Apa Bahasa Inggris dari 'cermai'?",
+        "pilihan": ["Malay gooseberry", "Soursop", "Passion fruit", "Fig"],
+        "jawaban": "Malay gooseberry"
+      },
+      {
+        "soal": "Apa Bahasa Inggris dari 'langsat'?",
+        "pilihan": ["Langsat", "Duku", "Rambutan", "Lychee"],
+        "jawaban": "Langsat"
+      }
+]

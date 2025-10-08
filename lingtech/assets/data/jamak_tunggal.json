@@ -1,0 +1,78 @@
+{
+    "singular": [
+      {
+        "word": "cat",
+        "example": "I have a cat.",
+        "translation": "Saya punya seekor kucing."
+      },
+      {
+        "word": "child",
+        "example": "The child is playing.",
+        "translation": "Anak itu sedang bermain."
+      },
+      {
+        "word": "man",
+        "example": "A man is waiting outside.",
+        "translation": "Seorang pria menunggu di luar."
+      },
+      {
+        "word": "woman",
+        "example": "A woman is cooking.",
+        "translation": "Seorang wanita sedang memasak."
+      },
+      {
+        "word": "mouse",
+        "example": "There is a mouse in the kitchen.",
+        "translation": "Ada seekor tikus di dapur."
+      },
+      {
+        "word": "box",
+        "example": "This is a box.",
+        "translation": "Ini adalah sebuah kotak."
+      },
+      {
+        "word": "bus",
+        "example": "The bus is late.",
+        "translation": "Busnya terlambat."
+      }
+    ],
+    
+    "plural": [
+      {
+        "word": "cats",
+        "example": "She has two cats.",
+        "translation": "Dia punya dua kucing."
+      },
+      {
+        "word": "children",
+        "example": "The children are laughing.",
+        "translation": "Anak-anak itu sedang tertawa."
+      },
+      {
+        "word": "men",
+        "example": "The men are working.",
+        "translation": "Para pria sedang bekerja."
+      },
+      {
+        "word": "women",
+        "example": "The women are talking.",
+        "translation": "Para wanita sedang berbicara."
+      },
+      {
+        "word": "mice",
+        "example": "Mice are running around.",
+        "translation": "Tikus-tikus itu berlarian."
+      },
+      {
+        "word": "boxes",
+        "example": "Those are boxes.",
+        "translation": "Itu adalah kotak-kotak."
+      },
+      {
+        "word": "buses",
+        "example": "The buses are arriving.",
+        "translation": "Bus-bus itu sedang datang."
+      }
+    ]
+}
+  

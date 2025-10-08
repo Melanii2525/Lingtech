@@ -1,0 +1,77 @@
+[
+    {
+        "soal": "Apa kata dalam Bahasa Inggris untuk 'Ayah'?",
+        "pilihan": ["Father", "Mother", "Uncle", "Grandfather"],
+        "jawaban": "Father"
+      },
+      {
+        "soal": "Apa kata dalam Bahasa Inggris untuk 'Ibu'?",
+        "pilihan": ["Mother", "Father", "Aunt", "Sister"],
+        "jawaban": "Mother"
+      },
+      {
+        "soal": "Apa kata dalam Bahasa Inggris untuk 'Anak Laki-laki'?",
+        "pilihan": ["Son", "Daughter", "Brother", "Father"],
+        "jawaban": "Son"
+      },
+      {
+        "soal": "Apa kata dalam Bahasa Inggris untuk 'Anak Perempuan'?",
+        "pilihan": ["Daughter", "Son", "Sister", "Mother"],
+        "jawaban": "Daughter"
+      },
+      {
+        "soal": "Apa kata dalam Bahasa Inggris untuk 'Kakek'?",
+        "pilihan": ["Grandfather", "Grandmother", "Uncle", "Father"],
+        "jawaban": "Grandfather"
+      },
+      {
+        "soal": "Apa kata dalam Bahasa Inggris untuk 'Nenek'?",
+        "pilihan": ["Grandmother", "Grandfather", "Aunt", "Mother"],
+        "jawaban": "Grandmother"
+      },
+      {
+        "soal": "Apa kata dalam Bahasa Inggris untuk 'Paman'?",
+        "pilihan": ["Uncle", "Aunt", "Father", "Brother"],
+        "jawaban": "Uncle"
+      },
+      {
+        "soal": "Apa kata dalam Bahasa Inggris untuk 'Bibi'?",
+        "pilihan": ["Aunt", "Mother", "Grandmother", "Sister"],
+        "jawaban": "Aunt"
+      },
+      {
+        "soal": "Apa kata dalam Bahasa Inggris untuk 'Kakak Laki-laki'?",
+        "pilihan": ["Older Brother", "Older Sister", "Younger Brother", "Father"],
+        "jawaban": "Older Brother"
+      },
+      {
+        "soal": "Apa kata dalam Bahasa Inggris untuk 'Kakak Perempuan'?",
+        "pilihan": ["Older Sister", "Older Brother", "Younger Sister", "Aunt"],
+        "jawaban": "Older Sister"
+      },
+      {
+        "soal": "Apa kata dalam Bahasa Inggris untuk 'Adik Laki-laki'?",
+        "pilihan": ["Younger Brother", "Younger Sister", "Older Brother", "Father"],
+        "jawaban": "Younger Brother"
+      },
+      {
+        "soal": "Apa kata dalam Bahasa Inggris untuk 'Adik Perempuan'?",
+        "pilihan": ["Younger Sister", "Younger Brother", "Older Sister", "Mother"],
+        "jawaban": "Younger Sister"
+      },
+      {
+        "soal": "Apa kata dalam Bahasa Inggris untuk 'Sepupu Laki-laki'?",
+        "pilihan": ["Male Cousin", "Female Cousin", "Older Brother", "Son"],
+        "jawaban": "Male Cousin"
+      },
+      {
+        "soal": "Apa kata dalam Bahasa Inggris untuk 'Sepupu Perempuan'?",
+        "pilihan": ["Female Cousin", "Male Cousin", "Sister", "Mother"],
+        "jawaban": "Female Cousin"
+      },
+      {
+        "soal": "Apa kata dalam Bahasa Inggris untuk 'Keluarga'?",
+        "pilihan": ["Family", "Brother", "Cousin", "Father"],
+        "jawaban": "Family"
+      }
+]

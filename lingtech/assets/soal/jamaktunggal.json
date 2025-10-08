@@ -1,0 +1,93 @@
+[
+    {
+      "soal": "Apa bentuk jamak dari kata \"cat\"?",
+      "pilihan": ["cat", "cats", "cates", "catz"],
+      "jawaban": "cats"
+    },
+    {
+      "soal": "Kalimat \"I have a cat\" menggunakan bentuk...",
+      "pilihan": ["Plural", "Singular", "Kata kerja", "Past tense"],
+      "jawaban": "Singular"
+    },
+    {
+      "soal": "Apa arti dari kalimat \"The child is playing\"?",
+      "pilihan": [
+        "Anak-anak sedang makan",
+        "Anak itu sedang bermain",
+        "Orang itu sedang bermain",
+        "Anak-anak itu menangis"
+      ],
+      "jawaban": "Anak itu sedang bermain"
+    },
+    {
+      "soal": "Bentuk plural dari \"child\" adalah...",
+      "pilihan": ["childs", "childes", "children", "childrens"],
+      "jawaban": "children"
+    },
+    {
+      "soal": "Kalimat \"A woman is cooking\" menggunakan kata...",
+      "pilihan": ["Plural", "Singular", "Lampau", "Tanya"],
+      "jawaban": "Singular"
+    },
+    {
+      "soal": "Apa bentuk jamak dari \"mouse\"?",
+      "pilihan": ["mouses", "mices", "mice", "mouse"],
+      "jawaban": "mice"
+    },
+    {
+      "soal": "Kalimat \"This is a box\" menggunakan kata benda bentuk...",
+      "pilihan": ["Plural", "Jamakan", "Singular", "Kata kerja"],
+      "jawaban": "Singular"
+    },
+    {
+      "soal": "Apa bentuk tunggal dari \"cats\"?",
+      "pilihan": ["cat", "cate", "catch", "cut"],
+      "jawaban": "cat"
+    },
+    {
+      "soal": "Kalimat \"The children are laughing\" berarti...",
+      "pilihan": [
+        "Anak itu sedang tertawa",
+        "Anak-anak itu sedang tertawa",
+        "Anak-anak itu sedang bermain",
+        "Anak itu sedang menangis"
+      ],
+      "jawaban": "Anak-anak itu sedang tertawa"
+    },
+    {
+      "soal": "Apa bentuk tunggal dari \"men\"?",
+      "pilihan": ["mans", "manses", "man", "mens"],
+      "jawaban": "man"
+    },
+    {
+      "soal": "Kalimat \"The women are talking\" berarti...",
+      "pilihan": [
+        "Wanita itu sedang berbicara",
+        "Para wanita sedang berbicara",
+        "Wanita itu sedang tertawa",
+        "Para pria sedang berbicara"
+      ],
+      "jawaban": "Para wanita sedang berbicara"
+    },
+    {
+      "soal": "Apa bentuk tunggal dari \"buses\"?",
+      "pilihan": ["bus", "busse", "buss", "bas"],
+      "jawaban": "bus"
+    },
+    {
+      "soal": "Kalimat \"Mice are running around\" menggunakan bentuk...",
+      "pilihan": ["Singular", "Lampau", "Plural", "Kata sifat"],
+      "jawaban": "Plural"
+    },
+    {
+      "soal": "Apa bentuk plural dari \"box\"?",
+      "pilihan": ["boxs", "boxen", "boxes", "boxies"],
+      "jawaban": "boxes"
+    },
+    {
+      "soal": "Kalimat \"The bus is late\" menggunakan bentuk...",
+      "pilihan": ["Plural", "Kata kerja", "Singular", "Tanya"],
+      "jawaban": "Singular"
+    }
+]
+  

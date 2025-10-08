@@ -1,0 +1,102 @@
+[
+    {
+      "indonesia": "Merah",
+      "english": "Red",
+      "image": "assets/merah.png"
+    },
+    {
+      "indonesia": "Biru",
+      "english": "Blue",
+      "image": "assets/biru.png"
+    },
+    {
+      "indonesia": "Kuning",
+      "english": "Yellow",
+      "image": "assets/kuning.png"
+    },
+    {
+      "indonesia": "Hijau",
+      "english": "Green",
+      "image": "assets/hijau.png"
+    },
+    {
+      "indonesia": "Ungu",
+      "english": "Purple",
+      "image": "assets/ungu.png"
+    },
+    {
+      "indonesia": "Hitam",
+      "english": "Black",
+      "image": "assets/hitam.png"
+    },
+    {
+      "indonesia": "Putih",
+      "english": "White",
+      "image": "assets/putih.png"
+    },
+    {
+      "indonesia": "Abu-abu",
+      "english": "Grey",
+      "image": "assets/grey.png"
+    },
+    {
+      "indonesia": "Coklat",
+      "english": "Brown",
+      "image": "assets/coklat.png"
+    },
+    {
+      "indonesia": "Oranye",
+      "english": "Orange",
+      "image": "assets/orange.png"
+    },
+    {
+      "indonesia": "Merah Muda",
+      "english": "Pink",
+      "image": "assets/pink.png"
+    },
+    {
+      "indonesia": "Emas",
+      "english": "Gold",
+      "image": "assets/emas.png"
+    },
+    {
+      "indonesia": "Perak",
+      "english": "Silver",
+      "image": "assets/silver.png"
+    },
+    {
+      "indonesia": "Hijau Limau",
+      "english": "Lime",
+      "image": "assets/hijaulimau.png"
+    },
+    {
+      "indonesia": "Biru Laut",
+      "english": "Teal",
+      "image": "assets/birulaut.png"
+    },
+    {
+      "indonesia": "Merah Marun",
+      "english": "Maroon",
+      "image": "assets/maroon.png"
+    },
+    {
+      "indonesia": "Kuning Gading",
+      "english": "Ivory",
+      "image": "assets/ivory.png"
+    },
+    {
+      "indonesia": "Lavender",
+      "english": "Lavender",
+      "image": "assets/lavender.png"
+    },
+    {
+      "indonesia": "Turkuois",
+      "english": "Turquoise",
+      "image": "assets/turquoise.png"
+    },
+    {
+      "indonesia": "Beige",
+      "english": "Beige",
+      "image": "assets/beige.png"
+    }
+]

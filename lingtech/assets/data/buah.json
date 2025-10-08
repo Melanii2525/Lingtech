@@ -1,0 +1,153 @@
+[
+    {
+      "indonesia": "Apel",
+      "english": "Apple",
+      "image": "assets/apel.png"
+    },
+    {
+      "indonesia": "Pisang",
+      "english": "Banana",
+      "image": "assets/pisang.png"
+    },
+    {
+        "indonesia": "Alpukat",
+        "english": "Avocado",
+        "image": "assets/alpukat.png"
+    },
+    {
+        "indonesia": "Jambu",
+        "english": "Guava",
+        "image": "assets/jambu.png"
+    },
+    {
+        "indonesia": "Melon",
+        "english": "Melon",
+        "image": "assets/melon.png"
+    },
+    {
+        "indonesia": "Pepaya",
+        "english": "Papaya",
+        "image": "assets/papaya.png"
+    },
+    {
+        "indonesia": "Kelapa",
+        "english": "Coconut",
+        "image": "assets/kelapa.png"
+    },
+    {
+        "indonesia": "Stroberry",
+        "english": "Stroberry",
+        "image": "assets/stroberry.png"
+    },
+    {
+        "indonesia": "Nanas",
+        "english": "Pineapple",
+        "image": "assets/nanas.png"
+    },
+    {
+        "indonesia": "Semangka",
+        "english": "Watermelon",
+        "image": "assets/semangka.png"
+    },
+    {
+        "indonesia": "Anggur",
+        "english": "Grape",
+        "image": "assets/anggur.png"
+    },
+    {
+        "indonesia": "Mangga",
+        "english": "Mango",
+        "image": "assets/mangga.png"
+    },
+    {
+        "indonesia": "Jeruk",
+        "english": "Orange",
+        "image": "assets/jeruk.png"
+    },
+    {
+        "indonesia": "Kiwi",
+        "english": "Kiwi",
+        "image": "assets/kiwi.png"
+    },
+    {
+        "indonesia": "Delima",
+        "english": "Pomegranate",
+        "image": "assets/delima.png"
+    },
+    {
+        "indonesia": "Jambu air",
+        "english": "Water apple",
+        "image": "assets/jambuair.png"
+    },
+    {
+        "indonesia": "Rambutan",
+        "english": "Rambutan",
+        "image": "assets/rambutan.png"
+    },
+    {
+        "indonesia": "Durian",
+        "english": "Durian",
+        "image": "assets/durian.png"
+    },
+    {
+        "indonesia": "Salak",
+        "english": "Salak",
+        "image": "assets/salak.png"
+    },
+    {
+        "indonesia": "Manggis",
+        "english": "Mangosteen",
+        "image": "assets/manggis.png"
+    },
+    {
+        "indonesia": "Leci",
+        "english": "Lychee",
+        "image": "assets/leci.png"
+    },
+    {
+        "indonesia": "Sawo",
+        "english": "Sapodilla",
+        "image": "assets/sawo.png"
+    },
+    {
+        "indonesia": "Belimbing",
+        "english": "Star fruit",
+        "image": "assets/belimbing.png"
+    },
+    {
+        "indonesia": "Sirsak",
+        "english": "Soursop",
+        "image": "assets/sirsak.png"
+    },
+    {
+        "indonesia": "Markisa",
+        "english": "Passion fruit",
+        "image": "assets/markisa.png"
+    },
+    {
+        "indonesia": "Naga",
+        "english": "Dragon fruit",
+        "image": "assets/naga.png"
+    },
+    {
+        "indonesia": "Cermai",
+        "english": "Malay gooseberry",
+        "image": "assets/cermai.png"
+    },
+    {
+        "indonesia": "Duku",
+        "english": "Duku",
+        "image": "assets/duku.png"
+    },
+    {
+        "indonesia": "Langsat",
+        "english": "Langsat",
+        "image": "assets/langsat.png"
+    },
+    {
+        "indonesia": "Tin",
+        "english": "Fig",
+        "image": "assets/tin.png"
+    }
+  ]
+  

@@ -1,0 +1,102 @@
+[
+    {
+      "soal": "Apa Bahasa Inggris dari 'Bangun tidur'?",
+      "pilihan": ["Wake up", "Go to sleep", "Take a nap", "Get dressed"],
+      "jawaban": "Wake up"
+    },
+    {
+      "soal": "Apa Bahasa Inggris dari 'Menyikat gigi'?",
+      "pilihan": ["Wash face", "Brush teeth", "Comb hair", "Take a shower"],
+      "jawaban": "Brush teeth"
+    },
+    {
+      "soal": "Apa arti 'Take a shower'?",
+      "pilihan": ["Mandi", "Sarapan", "Tidur", "Belajar"],
+      "jawaban": "Take a shower"
+    },
+    {
+      "soal": "Setelah bangun tidur, kita harus...",
+      "pilihan": ["Brush teeth", "Eat dinner", "Watch TV", "Go to school"],
+      "jawaban": "Brush teeth"
+    },
+    {
+      "soal": "Kegiatan 'Sarapan' dalam Bahasa Inggris adalah...",
+      "pilihan": ["Eat breakfast", "Eat lunch", "Eat dinner", "Snack"],
+      "jawaban": "Eat breakfast"
+    },
+    {
+      "soal": "Setelah sarapan, kita biasanya...",
+      "pilihan": ["Go to school", "Go home", "Take a nap", "Play"],
+      "jawaban": "Go to school"
+    },
+    {
+      "soal": "Apa Bahasa Inggris dari 'Belajar'?",
+      "pilihan": ["Study", "Read", "Play", "Sleep"],
+      "jawaban": "Study"
+    },
+    {
+      "soal": "Kegiatan 'Istirahat' disebut...",
+      "pilihan": ["Take a nap", "Take a break", "Play", "Eat"],
+      "jawaban": "Take a break"
+    },
+    {
+      "soal": "Apa arti dari 'Eat lunch'?",
+      "pilihan": ["Makan siang", "Makan malam", "Sarapan", "Ngemil"],
+      "jawaban": "Eat lunch"
+    },
+    {
+      "soal": "Setelah sekolah, kita biasanya...",
+      "pilihan": ["Go home", "Go to school", "Eat breakfast", "Take a shower"],
+      "jawaban": "Go home"
+    },
+    {
+      "soal": "Apa Bahasa Inggris dari 'Tidur siang'?",
+      "pilihan": ["Sleep", "Take a nap", "Go to sleep", "Rest"],
+      "jawaban": "Take a nap"
+    },
+    {
+      "soal": "Apa arti dari 'Do homework'?",
+      "pilihan": ["Mengerjakan PR", "Makan siang", "Belajar", "Main"],
+      "jawaban": "Do homework"
+    },
+    {
+      "soal": "Kegiatan 'Bermain' dalam Bahasa Inggris adalah...",
+      "pilihan": ["Play", "Sleep", "Study", "Eat"],
+      "jawaban": "Play"
+    },
+    {
+      "soal": "Apa Bahasa Inggris dari 'Makan malam'?",
+      "pilihan": ["Eat lunch", "Eat dinner", "Eat breakfast", "Snack"],
+      "jawaban": "Eat dinner"
+    },
+    {
+      "soal": "Sebelum tidur malam, biasanya kita...",
+      "pilihan": ["Watch TV", "Take a nap", "Go to school", "Do homework"],
+      "jawaban": "Watch TV"
+    },
+    {
+      "soal": "Apa Bahasa Inggris dari 'Menonton TV'?",
+      "pilihan": ["Watch TV", "Play games", "Study", "Listen to music"],
+      "jawaban": "Watch TV"
+    },
+    {
+      "soal": "Setelah menonton TV, kita biasanya...",
+      "pilihan": ["Go to sleep", "Take a break", "Play", "Go to school"],
+      "jawaban": "Go to sleep"
+    },
+    {
+      "soal": "Apa arti dari 'Go to sleep'?",
+      "pilihan": ["Tidur malam", "Tidur siang", "Bangun tidur", "Sarapan"],
+      "jawaban": "Go to sleep"
+    },
+    {
+      "soal": "Apa yang dilakukan setelah pulang sekolah?",
+      "pilihan": ["Take a nap", "Eat lunch", "Go to sleep", "Go to school"],
+      "jawaban": "Take a nap"
+    },
+    {
+      "soal": "Kapan waktu untuk 'Eat dinner'?",
+      "pilihan": ["In the morning", "In the afternoon", "In the evening", "At school"],
+      "jawaban": "In the evening"
+    }
+  ]  

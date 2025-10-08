@@ -1,0 +1,102 @@
+[
+    {
+      "indonesia": "Meja",
+      "english": "Table",
+      "image": "assets/meja.png"
+    },
+    {
+      "indonesia": "Kursi",
+      "english": "Chair",
+      "image": "assets/kursi.png"
+    },
+    {
+      "indonesia": "Buku",
+      "english": "Book",
+      "image": "assets/buku1.png"
+    },
+    {
+      "indonesia": "Pintu",
+      "english": "Door",
+      "image": "assets/pintu.png"
+    },
+    {
+      "indonesia": "Jendela",
+      "english": "Window",
+      "image": "assets/jendela.png"
+    },
+    {
+      "indonesia": "Lampu",
+      "english": "Lamp",
+      "image": "assets/lampu.png"
+    },
+    {
+      "indonesia": "Komputer",
+      "english": "Computer",
+      "image": "assets/komputer.png"
+    },
+    {
+      "indonesia": "Telepon",
+      "english": "Phone",
+      "image": "assets/hp.png"
+    },
+    {
+      "indonesia": "Pulpen",
+      "english": "Pen",
+      "image": "assets/pulpen.png"
+    },
+    {
+      "indonesia": "Pensil",
+      "english": "Pencil",
+      "image": "assets/pensil1.png"
+    },
+    {
+      "indonesia": "Kertas",
+      "english": "Paper",
+      "image": "assets/kertas.png"
+    },
+    {
+      "indonesia": "Lemari",
+      "english": "Cabinet",
+      "image": "assets/lemari.png"
+    },
+    {
+      "indonesia": "Sofa",
+      "english": "Sofa",
+      "image": "assets/sofa.png"
+    },
+    {
+      "indonesia": "Tempat Tidur",
+      "english": "Bed",
+      "image": "assets/kasur.png"
+    },
+    {
+      "indonesia": "Bantal",
+      "english": "Pillow",
+      "image": "assets/bantal.png"
+    },
+    {
+      "indonesia": "Selimut",
+      "english": "Blanket",
+      "image": "assets/slimut.png"
+    },
+    {
+      "indonesia": "Gelas",
+      "english": "Glass",
+      "image": "assets/gelas.png"
+    },
+    {
+      "indonesia": "Sendok",
+      "english": "Spoon",
+      "image": "assets/sendok.png"
+    },
+    {
+      "indonesia": "Garpu",
+      "english": "Fork",
+      "image": "assets/garpu.png"
+    },
+    {
+      "indonesia": "Pisau",
+      "english": "Knife",
+      "image": "assets/pisau.png"
+    }
+]

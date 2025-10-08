@@ -1,0 +1,132 @@
+[
+    {
+      "soal": "Apa arti dari ekspresi \"How are you?\"?",
+      "pilihan": [
+        "Apa kabar?",
+        "Selamat pagi!",
+        "Apa yang kamu lakukan?",
+        "Terima kasih banyak!"
+      ],
+      "jawaban": "Apa kabar?"
+    },
+    {
+      "soal": "Bagaimana balasan yang tepat untuk \"How are you?\"?",
+      "pilihan": [
+        "Nice to meet you.",
+        "I'm sorry.",
+        "I'm fine, thank you.",
+        "See you later."
+      ],
+      "jawaban": "I'm fine, thank you."
+    },
+    {
+      "soal": "Ekspresi \"Nice to meet you.\" digunakan untuk...",
+      "pilihan": [
+        "Menanyakan waktu",
+        "Pertemuan pertama",
+        "Meminta izin",
+        "Mengucapkan selamat pagi"
+      ],
+      "jawaban": "Pertemuan pertama"
+    },
+    {
+      "soal": "Ekspresi \"See you later.\" adalah ungkapan untuk...",
+      "pilihan": [
+        "Meminta maaf",
+        "Perpisahan informal",
+        "Berterima kasih",
+        "Menanyakan kabar"
+      ],
+      "jawaban": "Perpisahan informal"
+    },
+    {
+      "soal": "Apa arti dari \"Thank you very much.\"?",
+      "pilihan": [
+        "Terima kasih banyak.",
+        "Permisi.",
+        "Sama-sama.",
+        "Selamat malam."
+      ],
+      "jawaban": "Terima kasih banyak."
+    },
+    {
+      "soal": "Balasan yang tepat setelah seseorang mengucapkan \"Thank you very much.\" adalah...",
+      "pilihan": [
+        "Excuse me.",
+        "You're welcome.",
+        "I'm sorry.",
+        "Good morning!"
+      ],
+      "jawaban": "You're welcome."
+    },
+    {
+      "soal": "Apa arti dari \"Excuse me.\"?",
+      "pilihan": [
+        "Permisi.",
+        "Maaf.",
+        "Sampai jumpa.",
+        "Apa kabar?"
+      ],
+      "jawaban": "Permisi."
+    },
+    {
+      "soal": "Jika seseorang berkata \"I'm sorry.\", itu berarti mereka sedang...",
+      "pilihan": [
+        "Meminta maaf.",
+        "Mengucapkan terima kasih.",
+        "Minta izin.",
+        "Mengungkapkan kekaguman."
+      ],
+      "jawaban": "Meminta maaf."
+    },
+    {
+      "soal": "Ekspresi \"That's great!\" menunjukkan...",
+      "pilihan": [
+        "Kekaguman atau kegembiraan.",
+        "Permintaan maaf.",
+        "Pertanyaan waktu.",
+        "Perpisahan formal."
+      ],
+      "jawaban": "Kekaguman atau kegembiraan."
+    },
+    {
+      "soal": "Apa arti dari ekspresi \"I don't understand.\"?",
+      "pilihan": [
+        "Saya tidak mengerti.",
+        "Terima kasih banyak.",
+        "Saya butuh bantuan.",
+        "Selamat pagi."
+      ],
+      "jawaban": "Saya tidak mengerti."
+    },
+    {
+      "soal": "Ekspresi \"Good morning!\" digunakan pada waktu...",
+      "pilihan": [
+        "Malam",
+        "Pagi",
+        "Siang",
+        "Sore"
+      ],
+      "jawaban": "Pagi"
+    },
+    {
+      "soal": "Jika seseorang bertanya \"What time is it?\", mereka ingin tahu...",
+      "pilihan": [
+        "Hari apa ini?",
+        "Jam berapa?",
+        "Apa kabar?",
+        "Di mana kamu?"
+      ],
+      "jawaban": "Jam berapa?"
+    },
+    {
+      "soal": "Ekspresi \"I need help.\" digunakan ketika seseorang...",
+      "pilihan": [
+        "Minta maaf",
+        "Minta izin",
+        "Butuh bantuan",
+        "Mengucapkan terima kasih"
+      ],
+      "jawaban": "Butuh bantuan"
+    }
+]  

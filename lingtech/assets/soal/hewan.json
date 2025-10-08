@@ -1,0 +1,102 @@
+[
+    {
+        "soal": "Apa bahasa Inggris dari 'kucing'?",
+        "pilihan": ["Dog", "Cat", "Rabbit", "Tiger"],
+        "jawaban": "Cat"
+      },
+      {
+        "soal": "Apa bahasa Inggris dari 'anjing'?",
+        "pilihan": ["Dog", "Horse", "Bird", "Monkey"],
+        "jawaban": "Dog"
+      },
+      {
+        "soal": "Apa bahasa Inggris dari 'ikan'?",
+        "pilihan": ["Cat", "Fish", "Lion", "Dog"],
+        "jawaban": "Fish"
+      },
+      {
+        "soal": "Hewan apa yang mengeluarkan suara 'meong'?",
+        "pilihan": ["Anjing", "Kucing", "Sapi", "Domba"],
+        "jawaban": "Kucing"
+      },
+      {
+        "soal": "Hewan apa yang mengeluarkan suara 'guk-guk'?",
+        "pilihan": ["Anjing", "Kucing", "Burung", "Kuda"],
+        "jawaban": "Anjing"
+      },
+      {
+        "soal": "Apa bahasa Inggris dari 'burung'?",
+        "pilihan": ["Bird", "Rabbit", "Horse", "Elephant"],
+        "jawaban": "Bird"
+      },
+      {
+        "soal": "Hewan apa yang dikenal memiliki leher panjang?",
+        "pilihan": ["Singa", "Gajah", "Jerapah", "Harimau"],
+        "jawaban": "Jerapah"
+      },
+      {
+        "soal": "Hewan apa yang disebut sebagai raja hutan?",
+        "pilihan": ["Singa", "Harimau", "Gajah", "Zebra"],
+        "jawaban": "Singa"
+      },
+      {
+        "soal": "Hewan apa yang bisa terbang?",
+        "pilihan": ["Ikan", "Burung", "Kucing", "Anjing"],
+        "jawaban": "Burung"
+      },
+      {
+        "soal": "Apa bahasa Inggris dari 'kelinci'?",
+        "pilihan": ["Rabbit", "Dog", "Cat", "Horse"],
+        "jawaban": "Rabbit"
+      },
+      {
+        "soal": "Hewan apa yang memiliki belalai?",
+        "pilihan": ["Harimau", "Gajah", "Kuda", "Singa"],
+        "jawaban": "Gajah"
+      },
+      {
+        "soal": "Apa bahasa Inggris dari 'singa'?",
+        "pilihan": ["Lion", "Tiger", "Cat", "Leopard"],
+        "jawaban": "Lion"
+      },
+      {
+        "soal": "Hewan apa yang dikenal sebagai pelari tercepat?",
+        "pilihan": ["Gajah", "Kuda", "Cheetah", "Kanguru"],
+        "jawaban": "Cheetah"
+      },
+      {
+        "soal": "Apa bahasa Inggris dari 'kuda'?",
+        "pilihan": ["Dog", "Horse", "Lion", "Cat"],
+        "jawaban": "Horse"
+      },
+      {
+        "soal": "Hewan apa yang dikenal memiliki bintik-bintik pada tubuhnya?",
+        "pilihan": ["Harimau", "Macan tutul", "Gajah", "Kuda"],
+        "jawaban": "Macan tutul"
+      },
+      {
+        "soal": "Manakah dari hewan berikut yang termasuk mamalia?",
+        "pilihan": ["Ikan", "Burung", "Gajah", "Ular"],
+        "jawaban": "Gajah"
+      },
+      {
+        "soal": "Hewan apa yang hidup di laut?",
+        "pilihan": ["Singa", "Ikan", "Gajah", "Beruang"],
+        "jawaban": "Ikan"
+      },
+      {
+        "soal": "Hewan apa yang memiliki garis-garis di tubuhnya?",
+        "pilihan": ["Jerapah", "Zebra", "Gajah", "Kanguru"],
+        "jawaban": "Zebra"
+      },
+      {
+        "soal": "Apa bahasa Inggris dari 'beruang'?",
+        "pilihan": ["Bear", "Elephant", "Monkey", "Giraffe"],
+        "jawaban": "Bear"
+      },
+      {
+        "soal": "Hewan apa yang terkenal dengan telinga besarnya?",
+        "pilihan": ["Kelinci", "Gajah", "Singa", "Kucing"],
+        "jawaban": "Gajah"
+      }
+]

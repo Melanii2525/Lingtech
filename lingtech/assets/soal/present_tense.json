@@ -1,0 +1,113 @@
+[
+    {
+      "soal": "Apa bentuk kata kerja yang tepat untuk subjek \"He\"?",
+      "pilihan": ["eat", "reads", "read", "reading"],
+      "jawaban": "reads"
+    },
+    {
+      "soal": "Kalimat \"I eat breakfast every morning.\" menunjukkan kegiatan yang dilakukan...",
+      "pilihan": ["kemarin", "hari ini", "setiap pagi", "besok"],
+      "jawaban": "setiap pagi"
+    },
+    {
+      "soal": "Apa arti dari kalimat \"She writes a letter to her friend.\"?",
+      "pilihan": [
+        "Dia membaca buku untuk temannya.",
+        "Dia menulis surat untuk temannya.",
+        "Dia bermain dengan temannya.",
+        "Dia mengirim email ke temannya."
+      ],
+      "jawaban": "Dia menulis surat untuk temannya."
+    },
+    {
+      "soal": "Kata kerja \"barks\" cocok digunakan untuk subjek...",
+      "pilihan": ["We", "I", "It", "They"],
+      "jawaban": "It"
+    },
+    {
+      "soal": "Kalimat \"They watch TV in the evening.\" artinya...",
+      "pilihan": [
+        "Mereka belajar di malam hari.",
+        "Mereka menonton TV di malam hari.",
+        "Kami menonton TV pagi hari.",
+        "Dia menonton TV di siang hari."
+      ],
+      "jawaban": "Mereka menonton TV di malam hari."
+    },
+    {
+      "soal": "Untuk subjek \"You\", bentuk kata kerja yang benar adalah...",
+      "pilihan": ["plays", "playing", "play", "played"],
+      "jawaban": "play"
+    },
+    {
+      "soal": "Apa bentuk kalimat present tense untuk \"We\" dan kata kerja \"study\"?",
+      "pilihan": [
+        "We studies every day.",
+        "We study every day.",
+        "We studying every day.",
+        "We studied every day."
+      ],
+      "jawaban": "We study every day."
+    },
+    {
+      "soal": "Bentuk present tense untuk \"She\" dan \"write\" adalah...",
+      "pilihan": ["She write", "She writes", "She writing", "She written"],
+      "jawaban": "She writes"
+    },
+    {
+      "soal": "Apa arti dari kalimat \"You play football on Sundays.\"?",
+      "pilihan": [
+        "Kamu belajar sepak bola setiap Minggu.",
+        "Kamu bermain sepak bola setiap Minggu.",
+        "Kamu tidur setiap Minggu.",
+        "Kamu menonton sepak bola setiap Minggu."
+      ],
+      "jawaban": "Kamu bermain sepak bola setiap Minggu."
+    },
+    {
+      "soal": "Kalimat \"It barks loudly at night.\" menggambarkan...",
+      "pilihan": [
+        "Sebuah anjing menggonggong dengan keras di malam hari.",
+        "Sebuah kucing bermain di malam hari.",
+        "Sebuah mobil berbunyi di malam hari.",
+        "Sebuah burung bernyanyi di malam hari."
+      ],
+      "jawaban": "Sebuah anjing menggonggong dengan keras di malam hari."
+    },
+    {
+      "soal": "Bentuk kalimat yang benar untuk subjek \"I\" dan kata kerja \"eat\" adalah...",
+      "pilihan": [
+        "I eats breakfast.",
+        "I eating breakfast.",
+        "I eat breakfast.",
+        "I eaten breakfast."
+      ],
+      "jawaban": "I eat breakfast."
+    },
+    {
+      "soal": "Apa arti dari kalimat \"He reads a book every night.\"?",
+      "pilihan": [
+        "Dia (laki-laki) menonton TV setiap malam.",
+        "Dia (laki-laki) membaca buku setiap malam.",
+        "Dia (laki-laki) makan malam setiap malam.",
+        "Dia (laki-laki) tidur setiap malam."
+      ],
+      "jawaban": "Dia (laki-laki) membaca buku setiap malam."
+    },
+    {
+      "soal": "Kalimat \"We study English every day.\" menunjukkan subjek yang...",
+      "pilihan": [
+        "banyak orang",
+        "hanya satu orang",
+        "kami",
+        "saya"
+      ],
+      "jawaban": "kami"
+    },
+    {
+      "soal": "Subjek yang tepat untuk kata kerja \"watch\" dalam kalimat \"___ watch TV in the evening.\" adalah...",
+      "pilihan": ["You", "I", "They", "We"],
+      "jawaban": "They"
+    }
+]
+  

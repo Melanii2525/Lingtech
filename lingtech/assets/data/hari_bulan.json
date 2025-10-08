@@ -1,0 +1,25 @@
+{
+  "hari": [
+    { "indonesia": "Minggu", "english": "Sunday" },
+    { "indonesia": "Senin", "english": "Monday" },
+    { "indonesia": "Selasa", "english": "Tuesday" },
+    { "indonesia": "Rabu", "english": "Wednesday" },
+    { "indonesia": "Kamis", "english": "Thursday" },
+    { "indonesia": "Jumat", "english": "Friday" },
+    { "indonesia": "Sabtu", "english": "Saturday" }
+  ],
+  "bulan": [
+    { "indonesia": "Januari", "english": "January" },
+    { "indonesia": "Februari", "english": "February" },
+    { "indonesia": "Maret", "english": "March" },
+    { "indonesia": "April", "english": "April" },
+    { "indonesia": "Mei", "english": "May" },
+    { "indonesia": "Juni", "english": "June" },
+    { "indonesia": "Juli", "english": "July" },
+    { "indonesia": "Agustus", "english": "August" },
+    { "indonesia": "September", "english": "September" },
+    { "indonesia": "Oktober", "english": "October" },
+    { "indonesia": "November", "english": "November" },
+    { "indonesia": "Desember", "english": "December" }
+  ]
+}

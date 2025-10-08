@@ -1,0 +1,102 @@
+[
+    {
+        "soal": "Apa kata dalam Bahasa Inggris untuk 'Merah'?",
+        "pilihan": ["Red", "Blue", "Yellow", "Green"],
+        "jawaban": "Red"
+      },
+      {
+        "soal": "Apa kata dalam Bahasa Inggris untuk 'Biru'?",
+        "pilihan": ["Green", "Blue", "Purple", "Yellow"],
+        "jawaban": "Blue"
+      },
+      {
+        "soal": "Apa kata dalam Bahasa Inggris untuk 'Kuning'?",
+        "pilihan": ["Yellow", "Red", "Green", "Black"],
+        "jawaban": "Yellow"
+      },
+      {
+        "soal": "Apa kata dalam Bahasa Inggris untuk 'Hijau'?",
+        "pilihan": ["Green", "Purple", "Black", "White"],
+        "jawaban": "Green"
+      },
+      {
+        "soal": "Apa kata dalam Bahasa Inggris untuk 'Ungu'?",
+        "pilihan": ["Purple", "Pink", "Blue", "Green"],
+        "jawaban": "Purple"
+      },
+      {
+        "soal": "Apa kata dalam Bahasa Inggris untuk 'Hitam'?",
+        "pilihan": ["Black", "White", "Grey", "Silver"],
+        "jawaban": "Black"
+      },
+      {
+        "soal": "Apa kata dalam Bahasa Inggris untuk 'Putih'?",
+        "pilihan": ["White", "Grey", "Pink", "Black"],
+        "jawaban": "White"
+      },
+      {
+        "soal": "Apa kata dalam Bahasa Inggris untuk 'Abu-abu'?",
+        "pilihan": ["Grey", "Silver", "Brown", "Orange"],
+        "jawaban": "Grey"
+      },
+      {
+        "soal": "Apa kata dalam Bahasa Inggris untuk 'Coklat'?",
+        "pilihan": ["Brown", "Black", "Purple", "Red"],
+        "jawaban": "Brown"
+      },
+      {
+        "soal": "Apa kata dalam Bahasa Inggris untuk 'Oranye'?",
+        "pilihan": ["Orange", "Pink", "Red", "Yellow"],
+        "jawaban": "Orange"
+      },
+      {
+        "soal": "Apa kata dalam Bahasa Inggris untuk 'Merah Muda'?",
+        "pilihan": ["Pink", "Purple", "Red", "Blue"],
+        "jawaban": "Pink"
+      },
+      {
+        "soal": "Apa kata dalam Bahasa Inggris untuk 'Emas'?",
+        "pilihan": ["Gold", "Silver", "Bronze", "Copper"],
+        "jawaban": "Gold"
+      },
+      {
+        "soal": "Apa kata dalam Bahasa Inggris untuk 'Perak'?",
+        "pilihan": ["Silver", "Gold", "Bronze", "Copper"],
+        "jawaban": "Silver"
+      },
+      {
+        "soal": "Apa kata dalam Bahasa Inggris untuk 'Hijau Limau'?",
+        "pilihan": ["Lime", "Olive", "Teal", "Pink"],
+        "jawaban": "Lime"
+      },
+      {
+        "soal": "Apa kata dalam Bahasa Inggris untuk 'Biru Laut'?",
+        "pilihan": ["Teal", "Blue", "Grey", "Green"],
+        "jawaban": "Teal"
+      },
+      {
+        "soal": "Apa kata dalam Bahasa Inggris untuk 'Merah Marun'?",
+        "pilihan": ["Maroon", "Red", "Pink", "Purple"],
+        "jawaban": "Maroon"
+      },
+      {
+        "soal": "Apa kata dalam Bahasa Inggris untuk 'Kuning Gading'?",
+        "pilihan": ["Ivory", "Yellow", "Gold", "Beige"],
+        "jawaban": "Ivory"
+      },
+      {
+        "soal": "Apa kata dalam Bahasa Inggris untuk 'Lavender'?",
+        "pilihan": ["Lavender", "Purple", "Pink", "Blue"],
+        "jawaban": "Lavender"
+      },
+      {
+        "soal": "Apa kata dalam Bahasa Inggris untuk 'Turquoise'?",
+        "pilihan": ["Turquoise", "Teal", "Blue", "Green"],
+        "jawaban": "Turquoise"
+      },
+      {
+        "soal": "Apa kata dalam Bahasa Inggris untuk 'Beige'?",
+        "pilihan": ["Beige", "Brown", "Grey", "Pink"],
+        "jawaban": "Beige"
+      }
+]

@@ -1,0 +1,102 @@
+[
+    {
+        "soal": "Apa nama benda ini dalam Bahasa Inggris? (Meja)",
+        "pilihan": ["Table", "Chair", "Window", "Sofa"],
+        "jawaban": "Table"
+      },
+      {
+        "soal": "Apa nama benda ini dalam Bahasa Inggris? (Kursi)",
+        "pilihan": ["Pen", "Chair", "Spoon", "Bed"],
+        "jawaban": "Chair"
+      },
+      {
+        "soal": "Benda ini digunakan untuk menulis, apa nama dalam Bahasa Inggrisnya? (Pulpen)",
+        "pilihan": ["Pen", "Pencil", "Penknife", "Fork"],
+        "jawaban": "Pen"
+      },
+      {
+        "soal": "Untuk apa benda ini digunakan? (Buku)",
+        "pilihan": ["Makan", "Tidur", "Menulis", "Membaca"],
+        "jawaban": "Membaca"
+      },
+      {
+        "soal": "Apa nama benda ini dalam Bahasa Inggris? (Jendela)",
+        "pilihan": ["Door", "Table", "Window", "Chair"],
+        "jawaban": "Window"
+      },
+      {
+        "soal": "Jika kamu ingin menelepon seseorang, benda apa yang kamu gunakan? (Telepon)",
+        "pilihan": ["Lamp", "Phone", "Computer", "Pen"],
+        "jawaban": "Phone"
+      },
+      {
+        "soal": "Benda ini digunakan untuk menulis di kertas, apa nama dalam Bahasa Inggrisnya? (Pensil)",
+        "pilihan": ["Pen", "Pencil", "Fork", "Knife"],
+        "jawaban": "Pencil"
+      },
+      {
+        "soal": "Apa nama benda ini dalam Bahasa Inggris? (Pintu)",
+        "pilihan": ["Door", "Window", "Spoon", "Chair"],
+        "jawaban": "Door"
+      },
+      {
+        "soal": "Benda ini digunakan untuk penerangan, apa nama dalam Bahasa Inggrisnya? (Lampu)",
+        "pilihan": ["Lamp", "Fan", "Chair", "Table"],
+        "jawaban": "Lamp"
+      },
+      {
+        "soal": "Apa nama benda ini dalam Bahasa Inggris? (Komputer)",
+        "pilihan": ["Phone", "Computer", "Table", "Chair"],
+        "jawaban": "Computer"
+      },
+      {
+        "soal": "Benda ini digunakan untuk minum, apa nama dalam Bahasa Inggrisnya? (Gelas)",
+        "pilihan": ["Glass", "Cup", "Spoon", "Knife"],
+        "jawaban": "Glass"
+      },
+      {
+        "soal": "Apa nama benda ini dalam Bahasa Inggris? (Lemari)",
+        "pilihan": ["Cabinet", "Table", "Bed", "Sofa"],
+        "jawaban": "Cabinet"
+      },
+      {
+        "soal": "Benda ini digunakan untuk tidur, apa nama dalam Bahasa Inggrisnya? (Tempat Tidur)",
+        "pilihan": ["Bed", "Pillow", "Sofa", "Blanket"],
+        "jawaban": "Bed"
+      },
+      {
+        "soal": "Apa nama benda ini dalam Bahasa Inggris? (Bantal)",
+        "pilihan": ["Pillow", "Blanket", "Chair", "Table"],
+        "jawaban": "Pillow"
+      },
+      {
+        "soal": "Benda ini digunakan untuk menutupi tubuh saat tidur, apa nama dalam Bahasa Inggrisnya? (Selimut)",
+        "pilihan": ["Blanket", "Pillow", "Cup", "Spoon"],
+        "jawaban": "Blanket"
+      },
+      {
+        "soal": "Benda ini digunakan untuk makan, apa nama dalam Bahasa Inggrisnya? (Sendok)",
+        "pilihan": ["Fork", "Spoon", "Knife", "Plate"],
+        "jawaban": "Spoon"
+      },
+      {
+        "soal": "Apa nama benda ini dalam Bahasa Inggris? (Garpu)",
+        "pilihan": ["Spoon", "Fork", "Knife", "Cup"],
+        "jawaban": "Fork"
+      },
+      {
+        "soal": "Benda ini digunakan untuk memotong makanan, apa nama dalam Bahasa Inggrisnya? (Pisau)",
+        "pilihan": ["Spoon", "Fork", "Knife", "Scissors"],
+        "jawaban": "Knife"
+      },
+      {
+        "soal": "Apa nama benda ini dalam Bahasa Inggris? (Sofa)",
+        "pilihan": ["Chair", "Sofa", "Bed", "Table"],
+        "jawaban": "Sofa"
+      },
+      {
+        "soal": "Benda ini digunakan untuk membuka dan menutup ruangan, apa nama dalam Bahasa Inggrisnya? (Pintu)",
+        "pilihan": ["Door", "Window", "Table", "Cabinet"],
+        "jawaban": "Door"
+      }
+]

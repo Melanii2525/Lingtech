@@ -1,0 +1,11 @@
+{
+    "to, be": [
+      { "subject": "I", "to_be": "am", "example": "I am happy", "translation": "Saya senang" },
+      { "subject": "You", "to_be": "are", "example": "You are a student", "translation": "Kamu adalah seorang siswa" },
+      { "subject": "He", "to_be": "is", "example": "He is tall", "translation": "Dia (laki-laki) tinggi" },
+      { "subject": "She", "to_be": "is", "example": "She is kind", "translation": "Dia (perempuan) baik" },
+      { "subject": "It", "to_be": "is", "example": "It is a cat", "translation": "Itu adalah seekor kucing" },
+      { "subject": "We", "to_be": "are", "example": "We are friends", "translation": "Kami adalah teman" },
+      { "subject": "They", "to_be": "are", "example": "They are here", "translation": "Mereka ada di sini" }
+    ]
+}  

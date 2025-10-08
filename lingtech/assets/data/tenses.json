@@ -1,0 +1,76 @@
+{
+  "tenses": [
+    {
+      "tense": "Present Simple",
+      "example": "I eat an apple every day.",
+      "translation": "Saya makan apel setiap hari.",
+      "meaning": "Kebiasaan atau fakta."
+    },
+    {
+      "tense": "Present Continuous",
+      "example": "I am eating an apple right now.",
+      "translation": "Saya sedang makan apel sekarang.",
+      "meaning": "Aksi yang sedang terjadi."
+    },
+    {
+      "tense": "Present Perfect",
+      "example": "I have eaten an apple.",
+      "translation": "Saya sudah makan apel.",
+      "meaning": "Aksi selesai dengan relevansi sekarang."
+    },
+    {
+      "tense": "Present Perfect Continuous",
+      "example": "I have been eating an apple for 10 minutes.",
+      "translation": "Saya sudah makan apel selama 10 menit.",
+      "meaning": "Aksi yang dimulai di masa lalu dan berlanjut."
+    },
+    {
+      "tense": "Past Simple",
+      "example": "I ate an apple yesterday.",
+      "translation": "Saya makan apel kemarin.",
+      "meaning": "Aksi selesai di masa lalu."
+    },
+    {
+      "tense": "Past Continuous",
+      "example": "I was eating an apple when you called me.",
+      "translation": "Saya sedang makan apel ketika kamu menelepon saya.",
+      "meaning": "Aksi sedang terjadi di masa lalu."
+    },
+    {
+      "tense": "Past Perfect",
+      "example": "I had eaten an apple before you arrived.",
+      "translation": "Saya sudah makan apel sebelum kamu tiba.",
+      "meaning": "Aksi selesai sebelum aksi lain di masa lalu."
+    },
+    {
+      "tense": "Past Perfect Continuous",
+      "example": "I had been eating an apple for 10 minutes when you called.",
+      "translation": "Saya sudah makan apel selama 10 menit ketika kamu menelepon.",
+      "meaning": "Aksi berlanjut hingga titik tertentu di masa lalu."
+    },
+    {
+      "tense": "Future Simple",
+      "example": "I will eat an apple tomorrow.",
+      "translation": "Saya akan makan apel besok.",
+      "meaning": "Aksi yang akan terjadi di masa depan."
+    },
+    {
+      "tense": "Future Continuous",
+      "example": "I will be eating an apple at 5 PM.",
+      "translation": "Saya akan sedang makan apel pada jam 5 sore.",
+      "meaning": "Aksi yang akan sedang terjadi di masa depan."
+    },
+    {
+      "tense": "Future Perfect",
+      "example": "I will have eaten an apple by 5 PM.",
+      "translation": "Saya akan sudah makan apel pada jam 5 sore.",
+      "meaning": "Aksi selesai sebelum waktu tertentu di masa depan."
+    },
+    {
+      "tense": "Future Perfect Continuous",
+      "example": "I will have been eating an apple for 10 minutes by 5 PM.",
+      "translation": "Saya akan sudah makan apel selama 10 menit pada jam 5 sore.",
+      "meaning": "Aksi berlanjut hingga waktu tertentu di masa depan."
+    }
+  ]
+}

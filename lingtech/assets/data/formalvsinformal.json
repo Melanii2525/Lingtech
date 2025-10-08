@@ -1,0 +1,54 @@
+{
+  "expressions": [
+    {
+      "formal": "I am writing to inform you...",
+      "informal": "Just letting you know...",
+      "context": "Memberi informasi lewat email"
+    },
+    {
+      "formal": "I apologize for the inconvenience.",
+      "informal": "Sorry about that.",
+      "context": "Meminta maaf"
+    },
+    {
+      "formal": "Could you please clarify?",
+      "informal": "Can you explain?",
+      "context": "Meminta penjelasan"
+    },
+    {
+      "formal": "I would appreciate it if you could...",
+      "informal": "I'd be glad if you could...",
+      "context": "Permintaan sopan"
+    },
+    {
+      "formal": "I look forward to hearing from you.",
+      "informal": "Hope to hear from you soon.",
+      "context": "Menutup surat/email"
+    },
+    {
+      "formal": "Subsequently,",
+      "informal": "After that,",
+      "context": "Menyatakan urutan waktu"
+    },
+    {
+      "formal": "Furthermore,",
+      "informal": "Also,",
+      "context": "Menambahkan informasi"
+    },
+    {
+      "formal": "Nevertheless,",
+      "informal": "But,",
+      "context": "Menyatakan kontras"
+    },
+    {
+      "formal": "In conclusion,",
+      "informal": "So,",
+      "context": "Menyimpulkan"
+    },
+    {
+      "formal": "With regard to...",
+      "informal": "About...",
+      "context": "Mengenai suatu topik"
+    }
+  ]
+}
